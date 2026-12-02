@@ -1,4 +1,6 @@
-
+if(actionState == "down"){
+	draw_set_alpha(0.3)
+}
 var _tgtPan = instance_place(mouse_x,mouse_y,obj_PanelArray)
 if(_tgtPan!=undefined){
 	draw_text(mouse_x,mouse_y-16,global.targetPanel.xCord)
@@ -14,6 +16,7 @@ if(obj_BattleController.loadComplete==true){
 		draw_set_alpha(0.7)
 		draw_rectangle_colour(x-12,y-42,x-12+((hp/hpMax)*60),y-36,c_red,c_red,c_yellow,c_yellow,false)
 	}
+	
 }
 draw_set_alpha(1)
 

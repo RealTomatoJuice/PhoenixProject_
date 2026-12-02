@@ -2,6 +2,7 @@ var _gridWidth = 16
 var _gridHeight = 16
 turnOrder = array_create(0)
 global.turnCount = 0
+global.extraAp = 0
 
 audio_play_sound(Sound1,1,true)
 

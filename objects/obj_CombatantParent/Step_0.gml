@@ -5,23 +5,32 @@ obj_BattleController.battleGrid[xCord,yCord].occupied = true
 depth = obj_BattleController.battleGrid[xCord,yCord].xCord * -1
 if(obj_BattleController.loadComplete==true)
 {	
+	
+	
+	
 	if(ap<=0&&global.activeCombatant!=id)
 	{
 		ap = apMax
 	}
 	if(ap<=0&&global.activeCombatant==id){
-		if(global.turnCount>=array_length(obj_BattleController.turnOrder)-1)
-		{
-			global.turnCount = 0
-		}
-		else
-		{
-			global.turnCount ++
-		}
+		passTurn()
 	}
+
 	
 	if(global.activeCombatant == id)
-	{
+	{	
+		if(actionState = "down"){
+		ap = 0
+		hp = -1
+		passTurn()
+		}
+		else if(hp<=0){
+			ap = 0
+			actionState = "down"
+			hp = -1
+			passTurn()
+			exit
+		}
 		//action states
 		switch(actionState){
 			
@@ -113,6 +122,7 @@ if(obj_BattleController.loadComplete==true)
 			
 			case("gun"):
 				if(gun!=undefined){
+					
 					if(deactivate == false){
 						instance_deactivate_object(ui_BattleMenuButton0)
 						instance_deactivate_object(ui_BattleMenu0)
@@ -128,6 +138,12 @@ if(obj_BattleController.loadComplete==true)
 					
 					var _rangeCheck = PanelCheckRangeSquare(xCord-gun.range,yCord-gun.range,xCord+gun.range,yCord+gun.range,global.targetPanel)
 					
+					if(gun.ammo < 1){
+						actionState = "idle"
+						gun = undefined
+						instance_activate_object(ui_BattleMenu0)
+						instance_activate_object(ui_BattleMenuButton0)
+					}
 					
 					if(mouse_check_button_pressed(mb_left)&&_rangeCheck&&global.targetPanel.occupied==true){
 						var _target = global.targetPanel.entity
@@ -140,7 +156,7 @@ if(obj_BattleController.loadComplete==true)
 						if(ap>apMax){
 							ap = apMax
 						}
-						if(gun.ammo <= 0){
+						if(gun.ammo<=0){
 							actionState = "idle"
 							gun = undefined
 						}
@@ -161,21 +177,18 @@ if(obj_BattleController.loadComplete==true)
 						deactivate = true
 						instance_create_depth(ui_BattleMenu0.x,ui_BattleMenu0.y,ui_BattleMenu0.depth,ui_MagicMenu0)
 				}
-				if(mouse_check_button(mb_right)){
-						actionState = "idle"
-						deactivate = false
-						instance_activate_object(ui_BattleMenu0)
-						instance_activate_object(ui_BattleMenuButton0)
-						instance_destroy(ui_MagicMenu0)
-						instance_destroy(ui_MagicMenuButton0)
-					}
-					
-				
-				
-				
+			break;
+			
+			default:
+				actionState = "idle"
+				instance_activate_object(ui_BattleMenuButton0)
 			break;
 		}
 		
 		
 	}
+	
+
 }
+
+
