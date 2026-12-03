@@ -1,7 +1,4 @@
-var _turnSort = function(_current,_next){
-	//sort turn order functionw
-	return sign(_next.agi - _current.agi);
-}
+ 
 
 for(var _iN = 0 ; _iN < instance_number(obj_CombatantParent) ; _iN++){
 	var _instanceRef = instance_find(obj_CombatantParent,_iN);
@@ -10,7 +7,7 @@ for(var _iN = 0 ; _iN < instance_number(obj_CombatantParent) ; _iN++){
 		agi : _instanceRef.agi
 	}
 }
-array_sort(turnOrder,_turnSort)
+array_sort(turnOrder,turnSort)
 loadComplete = true;
 turnOrder[global.turnCount].instance.ap = turnOrder[global.turnCount].instance.apMax;
 instance_create_layer(0,0,"Instances",ui_BattleMenu0)
@@ -24,7 +21,7 @@ for(var _i = 0 ; _i < instance_number(obj_CombatantParent) ; _i++)
 	_assignId.spells[0] = init_spells.spellArray[0]
 	_assignId.spells[1] = init_spells.spellArray[1]
 	instance_find(obj_CombatantParent,_i).gun = init_equipment.equipmentArray[irandom_range(0,6)]
-	instance_find(obj_CombatantParent,_i).gun.ammo = irandom_range(ceil(instance_find(obj_CombatantParent,_i).gun.maxAmmo*0.3),instance_find(obj_CombatantParent,_i).gun.maxAmmo)
+	instance_find(obj_CombatantParent,_i).gun.ammo = ceil(irandom_range((instance_find(obj_CombatantParent,_i).gun.maxAmmo*0.3),instance_find(obj_CombatantParent,_i).gun.maxAmmo))
 }
 
 

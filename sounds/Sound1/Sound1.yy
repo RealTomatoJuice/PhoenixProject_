@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":150.78667,
+  "duration":179.56,
   "exportDir":"",
   "name":"Sound1",
   "parent":{

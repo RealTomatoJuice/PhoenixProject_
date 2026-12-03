@@ -5,23 +5,32 @@ obj_BattleController.battleGrid[xCord,yCord].occupied = true
 depth = obj_BattleController.battleGrid[xCord,yCord].xCord * -1
 if(obj_BattleController.loadComplete==true)
 {	
+	
+	
+	
 	if(ap<=0&&global.activeCombatant!=id)
 	{
 		ap = apMax
 	}
 	if(ap<=0&&global.activeCombatant==id){
-		if(global.turnCount>=array_length(obj_BattleController.turnOrder)-1)
-		{
-			global.turnCount = 0
-		}
-		else
-		{
-			global.turnCount ++
-		}
+		passTurn()
 	}
+
 	
 	if(global.activeCombatant == id)
-	{
+	{	
+		if(actionState = "down"){
+		ap = 0
+		hp = -1
+		passTurn()
+		}
+		else if(hp<=0){
+			ap = 0
+			actionState = "down"
+			hp = -1
+			passTurn()
+			exit
+		}
 		//action states
 		switch(actionState){
 			
@@ -147,6 +156,10 @@ if(obj_BattleController.loadComplete==true)
 						if(ap>apMax){
 							ap = apMax
 						}
+						if(gun.ammo<=0){
+							actionState = "idle"
+							gun = undefined
+						}
 						instance_activate_object(ui_BattleMenu0)
 						instance_activate_object(ui_BattleMenuButton0)
 						}
@@ -165,18 +178,17 @@ if(obj_BattleController.loadComplete==true)
 						instance_create_depth(ui_BattleMenu0.x,ui_BattleMenu0.y,ui_BattleMenu0.depth,ui_MagicMenu0)
 				}
 			break;
+			
+			default:
+				actionState = "idle"
+				instance_activate_object(ui_BattleMenuButton0)
+			break;
 		}
 		
 		
 	}
+	
+
 }
 
-if(hp<=0){
-	obj_BattleController.battleGrid[xCord,yCord].entity = undefined
-	obj_BattleController.battleGrid[xCord,yCord].occupied = false
-	var _idCheck = function(_element,_index){
-		return (_element == id)
-	}
-	array_delete(obj_BattleController.turnOrder,array_find_index(obj_BattleController.turnOrder,_idCheck),all)
-	instance_destroy(self)
-}
+
