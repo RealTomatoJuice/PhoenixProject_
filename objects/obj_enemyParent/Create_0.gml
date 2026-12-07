@@ -6,6 +6,7 @@ obj_BattleController.battleGrid[xCord,yCord].entity = id;
 obj_BattleController.battleGrid[xCord,yCord].occupied = true;
 depth = 1
 deactivate = false
+actionState = "idle"
 
 //test block to randomly generate stats
 

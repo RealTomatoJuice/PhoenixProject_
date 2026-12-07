@@ -9,7 +9,7 @@ if(_tgtPan!=undefined){
 
 if(obj_BattleController.loadComplete==true){
 	if(global.activeCombatant==id){
-		draw_sprite_ext(spr_CombatantPlaceholder,image_index,x,y,1,1,0,c_green,1)
+		draw_sprite_ext(Sprite11,image_index,x,y,1,1,0,c_green,1)
 	}
 	else{
 		draw_self()

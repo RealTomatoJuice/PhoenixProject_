@@ -21,7 +21,7 @@ mnd = irandom_range(10,45);
 agi = irandom_range(10,45);
 lck = irandom_range(10,45);
 
-//test block to generate stats from base attributes
+//test block to generate stats from base attributess
 
 apMax = round((vig+agi)/15) + 4;
 hpMax = vig*2 + round(mnd*1.2) + round(str*1.05) + 150;

@@ -1,0 +1,26 @@
+{
+  "$GMAnimCurve":"",
+  "%Name":"ani_damageShake",
+  "channels":[
+    {"$GMAnimCurveChannel":"","%Name":"y","colour":4281083598,"name":"y","points":[
+        {"th0":-0.1,"th1":0.1,"tv0":0.0,"tv1":0.0,"x":0.0,"y":0.0,},
+        {"th0":-0.1,"th1":0.1,"tv0":0.0,"tv1":0.0,"x":1.0,"y":0.0,},
+      ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":false,},
+    {"$GMAnimCurveChannel":"","%Name":"x","colour":4294901760,"name":"x","points":[
+        {"th0":-0.25,"th1":0.0,"tv0":0.0,"tv1":2.5760815E-07,"x":0.0,"y":4.0302114,},
+        {"th0":-0.080000035,"th1":0.07,"tv0":0.001348854,"tv1":-0.00051999645,"x":0.182542,"y":-4.709422,},
+        {"th0":-0.099999994,"th1":0.05,"tv0":0.0,"tv1":0.0,"x":0.35854962,"y":3.6826575,},
+        {"th0":-0.050000012,"th1":0.032202184,"tv0":0.0,"tv1":0.0,"x":0.5480916,"y":-1.778339,},
+        {"th0":-0.1,"th1":0.062763095,"tv0":0.0,"tv1":0.0,"x":0.74709564,"y":0.67502224,},
+        {"th0":-0.10678697,"th1":0.25,"tv0":0.0,"tv1":0.0,"x":1.0,"y":-1.5487957,},
+      ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
+  ],
+  "function":2,
+  "name":"ani_damageShake",
+  "parent":{
+    "name":"animations",
+    "path":"folders/animations.yy",
+  },
+  "resourceType":"GMAnimCurve",
+  "resourceVersion":"2.0",
+}

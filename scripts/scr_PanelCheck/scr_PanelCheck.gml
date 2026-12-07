@@ -60,11 +60,12 @@ function PanelCheckRangeSquare(_x1,_y1,_x2,_y2,_checkedId){
 		}
 }
 
-function EntityCheckRangeSquare(_x1,_y1,_x2,_y2,_checkedId){	
+function EntityCheckRangeSquare(_x1,_y1,_x2,_y2,_checkedObj){	
 	//x and y vars are INCLUSIVE here
 	var _iteration = 0
 	var validRange[]
-	validRange [0] = 0
+    validRange[0] = 0
+    var _ind = 0
 	for(var _x = _x1 ; _x < _x2+1 ; _x++){
 		_iteration++
 		for(var _y = _y1 ; _y < _y2+1 ; _y++){				
@@ -76,7 +77,10 @@ function EntityCheckRangeSquare(_x1,_y1,_x2,_y2,_checkedId){
 			else
 			{
 				if(obj_BattleController.battleGrid[_x,_y].entity!=undefined){
-					array_push(validRange,obj_BattleController.battleGrid[_x,_y].entity) 
+                    //recursive if to prevent undefined errors
+                        validRange[_ind] = obj_BattleController.battleGrid[_x,_y].entity
+                        _ind++
+                    
 				}
 			}
 		}
