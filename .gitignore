@@ -60,3 +60,11 @@ Temporary Items
 
 # GMRT build directory
 Build
+
+# GameMaker temporary and user-specific files
+*.yyp.user
+*.yy.user
+*.yymps
+*.yyz
+/configs/
+/datafiles_temp/

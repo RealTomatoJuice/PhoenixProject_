@@ -1,3 +1,4 @@
+global.activeCombatant.actionState = "magic"
 if(mouse_check_button(mb_right)){
 	global.activeCombatant.actionState = "idle"
 	global.activeCombatant.deactivate = false

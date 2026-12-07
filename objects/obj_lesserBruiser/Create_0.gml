@@ -6,6 +6,10 @@ obj_BattleController.battleGrid[xCord,yCord].entity = id;
 obj_BattleController.battleGrid[xCord,yCord].occupied = true;
 depth = 1
 deactivate = false
+target = undefined
+tgtInd = 0
+targetArray = undefined
+alarm[11] = 3
 
 //test block to randomly generate stats
 
@@ -30,6 +34,7 @@ critChance = lck/10;
 spMax = 100
 sp = spMax
 meleeApCost = 3
+ap = apMax
 
 //test block to generate equipment
 
@@ -40,6 +45,8 @@ var _empty = {
 for(var _i = 0 ; _i < 12 ; _i++){
 	spells[_i] = _empty
 }
+
+actionState = "idle"
 
 
 

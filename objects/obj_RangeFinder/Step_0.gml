@@ -6,7 +6,7 @@ PanelCheckRangeSquare(_x1,_y1,_x2,_y2,global.targetPanel)
 if(mouse_check_button_pressed(mb_left)){
 	
 	if(PanelCheckRangeSquare(_x1,_y1,_x2,_y2,global.targetPanel)){
-		validRange = EntityCheckRangeSquare(_x1,_y1,_x2,_y2,global.targetPanel)
+		validRange = EntityCheckRangeSquare(_x1,_y1,_x2,_y2,checkedObject)
 		magicFunction(validRange);
 		global.activeCombatant.ap -= ap
 		global.activeCombatant.sp -= sp

@@ -1,5 +1,5 @@
 function SpellPhasmShell(_validRange){
-	for(var _i = 1 ; _i < array_length(_validRange) ; _i++){
+	for(var _i = 0 ; _i < array_length(_validRange) ; _i++){
 		if(_validRange[_i].object_index!=obj_partyParent){
 			_validRange[_i].hp -= 40*(global.activeCombatant.spi/25+1)*(global.activeCombatant.mnd/50+1)
 		}

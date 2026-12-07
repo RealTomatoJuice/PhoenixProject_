@@ -4,7 +4,7 @@ turnOrder = array_create(0)
 global.turnCount = 0
 global.extraAp = 0
 
-audio_play_sound(Sound1,1,true)
+audio_play_sound(Sound1,1,true,1,1)
 
 
 

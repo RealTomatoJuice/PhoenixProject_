@@ -6,6 +6,7 @@ spellArray[0] = {
 	useRangeFinderWall : false,
 	xrange : 2,
 	yrange : 2,
+    checkedObject : obj_CombatantParent,
 	magicFunction : SpellPhasmShell
 }
 spellArray[1] = {
@@ -16,5 +17,6 @@ spellArray[1] = {
 	yrange : 6,
 	useRangeFinder : false,
 	useRangeFinderWall : true,
+    checkedObject : undefined,
 	magicFunction : SpellProtrude
 }

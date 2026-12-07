@@ -1,4 +1,4 @@
-
+ 
 
 for(var _iN = 0 ; _iN < instance_number(obj_CombatantParent) ; _iN++){
 	var _instanceRef = instance_find(obj_CombatantParent,_iN);
