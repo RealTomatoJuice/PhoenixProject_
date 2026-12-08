@@ -6,12 +6,12 @@ function turnSort(_current,_next){
 function passTurn(){
 	
 	if(global.turnCount>=array_length(obj_BattleController.turnOrder)-1)
-		{
-			global.turnCount = 0
-		}
-		else
-		{
-			global.turnCount ++
-		}	
+	{
+		global.turnCount = 0
+	}
+	else 
+	{
+		global.turnCount ++
+	}	
 		
 }

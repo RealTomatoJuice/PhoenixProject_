@@ -8,7 +8,7 @@ depth = 1
 deactivate = false
 target = undefined
 tgtInd = 0
-targetArray = undefined
+targetArray = EntityCheckRangeSquare(xCord-1,yCord-1,xCord+1,yCord-1,obj_partyParent)
 alarm[11] = 3
 
 //test block to randomly generate stats

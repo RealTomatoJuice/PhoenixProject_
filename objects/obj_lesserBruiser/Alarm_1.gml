@@ -35,17 +35,19 @@ if(global.activeCombatant==id){
 			}
 			else{
 				actionState = "melee"
+				show_debug_message("switched to melee")
 			}
 		break;
 		
 		case("melee"):
-			targetArray = EntityCheckRangeSquare(xCord-1,yCord-1,xCord+1,yCord-1,obj_partyParent)
+			targetArray = EntityCheckRangeSquare(xCord-1,yCord-1,xCord+1,yCord+1,obj_partyParent)
             
             if(tgtInd > array_length(targetArray)-1){
 					tgtInd = 0;
             }
             
 			if(ap>=3&&targetArray[tgtInd]!=0){
+				show_debug_message("attack called")
 				targetArray[tgtInd].hp -= round(40 + str*2)
 				ap -= 3
 				sp+=(15 * ((spi*10)/200))
@@ -61,6 +63,7 @@ if(global.activeCombatant==id){
 				alarm[1] = 0;
 			}
 			else{
+				show_debug_message("pass called!")
 				passTurn()
 			}	
 		break;
@@ -69,6 +72,7 @@ if(global.activeCombatant==id){
 			var flee = irandom_range(0,1)
 			
 			if(flee == 0){
+				show_debug_message("pass called!")
                 obj_BattleController.battleGrid[xCord,yCord].entity = undefined
 				obj_BattleController.battleGrid[xCord,yCord].occupied = false
 				xCord -= sign(target.xCord - xCord);

@@ -6,7 +6,7 @@ spellArray[0] = {
 	useRangeFinderWall : false,
 	xrange : 2,
 	yrange : 2,
-    checkedObject : obj_CombatantParent,
+    checkedObject : obj_enemyParent,
 	magicFunction : SpellPhasmShell
 }
 spellArray[1] = {
@@ -19,4 +19,15 @@ spellArray[1] = {
 	useRangeFinderWall : true,
     checkedObject : undefined,
 	magicFunction : SpellProtrude
+}
+spellArray[2] = {
+	name: "Lsr. Heal",
+	sp : 60,
+	ap : 4,
+	xrange : 1,
+	yrange : 1,
+	useRangeFinder : true,
+	useRangeFinderWall : false,
+    checkedObject : obj_partyParent,
+	magicFunction : SpellLsrHeal
 }

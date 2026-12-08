@@ -19,10 +19,6 @@ if(obj_BattleController.loadComplete==true)
 	
 	if(global.activeCombatant == id)
 	{	
-        if(!instance_exists(ui_BattleMenu0)){
-            instance_activate_object(ui_BattleMenu0)
-            instance_activate_object(ui_BattleMenuButton0)
-        }
 		agi = tempAgi
 		if(actionState = "down"){
 			ap = 0
@@ -39,6 +35,12 @@ if(obj_BattleController.loadComplete==true)
 			ap ++
 			global.extraAp --
 		}
+		
+		if(deactivate==false){
+			instance_activate_object(ui_BattleMenu0)
+			instance_activate_object(ui_BattleMenuButton0)
+		}
+		
 		//action states
 		switch(actionState){
 			

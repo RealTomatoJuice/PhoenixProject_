@@ -1,4 +1,4 @@
-var _x1 = global.targetPanel.xCord - xrange;
+ var _x1 = global.targetPanel.xCord - xrange;
 var _y1 = global.targetPanel.yCord - xrange;
 var _x2 = global.targetPanel.xCord + yrange;
 var _y2 = global.targetPanel.yCord + yrange;

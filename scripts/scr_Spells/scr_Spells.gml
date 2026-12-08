@@ -13,3 +13,9 @@ function SpellProtrude(_validRange){
 		_validRange[_i].occupied = true
 	}
 }
+
+function SpellLsrHeal(_validRange){
+	for(var _i = 1 ; _i < array_length(_validRange) ; _i++){
+		_validRange[_i].hp += ((_validRange[_i].hpMax/100)*25)
+	}
+}

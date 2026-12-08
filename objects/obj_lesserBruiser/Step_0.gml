@@ -7,7 +7,7 @@ depth = obj_BattleController.battleGrid[xCord,yCord].xCord * -1
 
 if(obj_BattleController.loadComplete==true)
 {		
-	if(ap<=0&&global.activeCombatant!=id)
+	if(ap<apMax&&global.activeCombatant!=id)
 	{
 		instance_activate_object(ui_BattleMenu0)
 		instance_activate_object(ui_BattleMenuButton0)

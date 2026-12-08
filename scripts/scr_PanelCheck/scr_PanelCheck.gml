@@ -74,13 +74,11 @@ function EntityCheckRangeSquare(_x1,_y1,_x2,_y2,_checkedObj){
 			{
 			
 			}
-			else
-			{
-				if(obj_BattleController.battleGrid[_x,_y].entity!=undefined){
+			else if(obj_BattleController.battleGrid[_x,_y].entity!=undefined){
                     //recursive if to prevent undefined errors
-                        validRange[_ind] = obj_BattleController.battleGrid[_x,_y].entity
-                        _ind++
-                    
+				if(object_get_parent(obj_BattleController.battleGrid[_x,_y].entity.object_index)==_checkedObj){
+					validRange[_ind] = obj_BattleController.battleGrid[_x,_y].entity
+					_ind++
 				}
 			}
 		}
