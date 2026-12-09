@@ -4,3 +4,4 @@ if(loadComplete==true)
 	 
 	 camera_set_view_target(combatCamera,global.activeCombatant)
 }
+

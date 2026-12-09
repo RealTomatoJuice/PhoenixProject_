@@ -1,21 +1,21 @@
 {
   "$GMObject":"",
-  "%Name":"obj_partyJuni",
+  "%Name":"obj_PartyJuni",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_partyJuni",
+  "name":"obj_PartyJuni",
   "overriddenProperties":[],
   "parent":{
     "name":"party",
     "path":"folders/objects/combatants/party.yy",
   },
   "parentObjectId":{
-    "name":"obj_partyParent",
-    "path":"objects/obj_partyParent/obj_partyParent.yy",
+    "name":"obj_PartyParent",
+    "path":"objects/obj_PartyParent/obj_PartyParent.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

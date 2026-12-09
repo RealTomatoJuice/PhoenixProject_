@@ -40,7 +40,9 @@ if(global.activeCombatant==id){
 		break;
 		
 		case("melee"):
-			targetArray = EntityCheckRangeSquare(xCord-1,yCord-1,xCord+1,yCord+1,obj_partyParent)
+            
+    
+			targetArray = EntityCheckRangeSquare(xCord-1,yCord-1,xCord+1,yCord+1,obj_PartyParent)
             
             if(tgtInd > array_length(targetArray)-1){
 					tgtInd = 0;

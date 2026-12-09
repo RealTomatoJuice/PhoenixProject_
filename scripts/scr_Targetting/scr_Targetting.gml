@@ -6,8 +6,8 @@ function Get_Target_Dis_Rand(_xCord,_yCord){
     
     var _findParty[]
     
-    for(var _i = 0 ; _i < instance_number(obj_partyParent) ; _i++){
-        _findParty[_i] = instance_find(obj_partyParent,_i)
+    for(var _i = 0 ; _i < instance_number(obj_PartyParent) ; _i++){
+        _findParty[_i] = instance_find(obj_PartyParent,_i)
     }
     
     show_debug_message("FIND PARTY PRINTED HERE")
@@ -58,13 +58,13 @@ function Get_Target_Dis_Closest(_xCord,_yCord){
         var _totalDis1 = abs(_totalDisx1) + abs(_totalDisy1)
         var _totalDis2 = abs(_totalDisx2) + abs(_totalDisy2)
         
-		return sign(_totalDis2 - _totalDis1)	
+		return sign(_totalDis1 - _totalDis2)	
 	}
     
     var _findParty[]
     
-    for(var _i = 0 ; _i < instance_number(obj_partyParent) ; _i++){
-        _findParty[_i] = instance_find(obj_partyParent,_i)
+    for(var _i = 0 ; _i < instance_number(obj_PartyParent) ; _i++){
+        _findParty[_i] = instance_find(obj_PartyParent,_i)
     }
     
 

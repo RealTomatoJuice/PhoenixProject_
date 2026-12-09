@@ -6,7 +6,7 @@ spellArray[0] = {
 	useRangeFinderWall : false,
 	xrange : 2,
 	yrange : 2,
-    checkedObject : obj_enemyParent,
+    checkedObject : obj_EnemyParent,
 	magicFunction : SpellPhasmShell
 }
 spellArray[1] = {
@@ -28,6 +28,6 @@ spellArray[2] = {
 	yrange : 1,
 	useRangeFinder : true,
 	useRangeFinderWall : false,
-    checkedObject : obj_partyParent,
+    checkedObject : obj_PartyParent,
 	magicFunction : SpellLsrHeal
 }

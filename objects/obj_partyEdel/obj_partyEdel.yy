@@ -1,13 +1,13 @@
 {
   "$GMObject":"",
-  "%Name":"obj_partyEdel",
+  "%Name":"obj_PartyEdel",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_partyEdel",
+  "name":"obj_PartyEdel",
   "overriddenProperties":[
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_CombatantParent","path":"objects/obj_CombatantParent/obj_CombatantParent.yy",},"propertyId":{"name":"partyNum","path":"objects/obj_CombatantParent/obj_CombatantParent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"3.0",},
   ],
@@ -16,8 +16,8 @@
     "path":"folders/objects/combatants/party.yy",
   },
   "parentObjectId":{
-    "name":"obj_partyParent",
-    "path":"objects/obj_partyParent/obj_partyParent.yy",
+    "name":"obj_PartyParent",
+    "path":"objects/obj_PartyParent/obj_PartyParent.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

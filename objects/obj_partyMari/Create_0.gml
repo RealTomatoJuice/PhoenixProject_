@@ -14,12 +14,12 @@ down = "S"
 left = "A"
 right = "D"
 
-str = irandom_range(10,45);
-vig = irandom_range(10,45);
-spi = irandom_range(10,45);
-mnd = irandom_range(10,45);
-agi = irandom_range(10,45);
-lck = irandom_range(10,45);
+str = 20;
+vig = 45;
+spi = 40;
+mnd = 25;
+agi = 20;
+lck = 30;
 
 tempAgi = agi
 //test block to generate stats from base attributes

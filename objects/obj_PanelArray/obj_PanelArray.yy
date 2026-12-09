@@ -41,5 +41,5 @@
     "path":"sprites/spr_WireFrameGrid1/spr_WireFrameGrid1.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

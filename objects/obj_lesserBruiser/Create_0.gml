@@ -8,7 +8,7 @@ depth = 1
 deactivate = false
 target = undefined
 tgtInd = 0
-targetArray = EntityCheckRangeSquare(xCord-1,yCord-1,xCord+1,yCord-1,obj_partyParent)
+targetArray = EntityCheckRangeSquare(xCord-1,yCord-1,xCord+1,yCord-1,obj_PartyParent)
 alarm[11] = 3
 
 //test block to randomly generate stats
@@ -18,12 +18,12 @@ down = "S"
 left = "A"
 right = "D"
 
-str = irandom_range(10,45);
-vig = irandom_range(10,45);
-spi = irandom_range(10,45);
-mnd = irandom_range(10,45);
-agi = irandom_range(10,45);
-lck = irandom_range(10,45);
+str = irandom_range(10,20);
+vig = irandom_range(10,20);
+spi = irandom_range(10,11);
+mnd = irandom_range(10,20);
+agi = irandom_range(10,11);
+lck = irandom_range(10,20);
 
 //test block to generate stats from base attributes
 

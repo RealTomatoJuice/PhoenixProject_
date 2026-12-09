@@ -10,10 +10,10 @@ if(_tgtPan!=undefined){
 if(obj_BattleController.loadComplete==true){
 	if(global.activeCombatant==id){
 		draw_sprite_ext(Sprite11,image_index,x,y,1,1,0,c_green,1)
-		draw_text(x,y-22,"AP : "+ string(ap) + "/" + string(apMax))
-		draw_text(camera_get_view_x(obj_BattleController.combatCamera),camera_get_view_y(obj_BattleController.combatCamera),"actionState : " + actionState)
-		draw_text(camera_get_view_x(obj_BattleController.combatCamera),camera_get_view_y(obj_BattleController.combatCamera)+12,"xDis : " + string(xDis))
-		draw_text(camera_get_view_x(obj_BattleController.combatCamera),camera_get_view_y(obj_BattleController.combatCamera)+24,"yDis : " + string(yDis))
+		//draw_text(x,y-22,"AP : "+ string(ap) + "/" + string(apMax))
+		//draw_text(camera_get_view_x(obj_BattleController.combatCamera),camera_get_view_y(obj_BattleController.combatCamera),"actionState : " + actionState)
+		//draw_text(camera_get_view_x(obj_BattleController.combatCamera),camera_get_view_y(obj_BattleController.combatCamera)+12,"xDis : " + string(xDis))
+		//draw_text(camera_get_view_x(obj_BattleController.combatCamera),camera_get_view_y(obj_BattleController.combatCamera)+24,"yDis : " + string(yDis))
 		if(actionState=="melee"){
 			draw_text(camera_get_view_x(obj_BattleController.combatCamera),camera_get_view_y(obj_BattleController.combatCamera)+36,"First Melee Target: " + string(targetArray[0].object_index))
 		}

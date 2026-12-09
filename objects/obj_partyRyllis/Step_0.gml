@@ -108,7 +108,7 @@ if(obj_BattleController.loadComplete==true)
 					
 					var _rangeCheck = PanelCheckRangeSquare(xCord-1,yCord-1,xCord+1,yCord+1,global.targetPanel)
 					
-					if(mouse_check_button_pressed(mb_left)&&_rangeCheck&&global.targetPanel.occupied==true&&global.targetPanel.entity.object_index!=obj_partyParent){
+					if(mouse_check_button_pressed(mb_left)&&_rangeCheck&&global.targetPanel.occupied==true&&global.targetPanel.entity.object_index!=obj_PartyParent){
 						var _meleeTarget = global.targetPanel.entity
 						show_debug_message(_meleeTarget)
 						_meleeTarget.hp -= round(40 + str*2)
@@ -120,6 +120,7 @@ if(obj_BattleController.loadComplete==true)
 						if(sp>spMax){
 							sp = spMax
 						}
+                        layer_sequence_create("SequenceEffects",_meleeTarget.x,_meleeTarget.y-32,seq_damage)
 						instance_activate_object(ui_BattleMenu0)
 						instance_activate_object(ui_BattleMenuButton0)
 						}
@@ -155,7 +156,7 @@ if(obj_BattleController.loadComplete==true)
 						instance_activate_object(ui_BattleMenuButton0)
 					}
 					
-					if(mouse_check_button_pressed(mb_left)&&_rangeCheck&&global.targetPanel.occupied==true&&global.targetPanel.entity.object_index!=obj_partyParent){
+					if(mouse_check_button_pressed(mb_left)&&_rangeCheck&&global.targetPanel.occupied==true&&global.targetPanel.entity.object_index!=obj_PartyParent){
 						var _target = global.targetPanel.entity
 						show_debug_message(_target)
 						_target.hp -= gun.damage
@@ -170,6 +171,7 @@ if(obj_BattleController.loadComplete==true)
 							actionState = "idle"
 							gun = undefined
 						}
+                        
 						instance_activate_object(ui_BattleMenu0)
 						instance_activate_object(ui_BattleMenuButton0)
 						}

@@ -1,6 +1,6 @@
 {
   "$GMObject":"",
-  "%Name":"obj_lesserBruiser",
+  "%Name":"obj_LesserBruiser",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
@@ -8,15 +8,15 @@
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":1,"eventType":2,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_lesserBruiser",
+  "name":"obj_LesserBruiser",
   "overriddenProperties":[],
   "parent":{
     "name":"enemies",
     "path":"folders/objects/combatants/enemies.yy",
   },
   "parentObjectId":{
-    "name":"obj_enemyParent",
-    "path":"objects/obj_enemyParent/obj_enemyParent.yy",
+    "name":"obj_EnemyParent",
+    "path":"objects/obj_EnemyParent/obj_EnemyParent.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,
